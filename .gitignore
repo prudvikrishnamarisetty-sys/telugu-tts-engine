@@ -1,0 +1,15 @@
+# Environments
+venv310/
+venv/
+.env
+__pycache__/
+
+# Audio Outputs
+*.mp3
+*.wav
+*.flac
+*.ogg
+
+# OS generated files
+.DS_Store
+Thumbs.db
